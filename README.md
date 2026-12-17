@@ -12,6 +12,7 @@
 - `/effort` does the same as `/thinking`
 - `/exit` does the same as `/quit`
 - Press `Esc` twice to stop the agent
+- Press `Ctrl+S` to put a half-typed message aside, and again to bring it back
 
 ## Install
 
