@@ -11,6 +11,7 @@
 - `/clear` does the same as `/new`
 - `/effort` does the same as `/thinking`
 - `/exit` does the same as `/quit`
+- Press `Esc` twice to stop the agent
 
 ## Install
 
