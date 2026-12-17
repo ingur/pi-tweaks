@@ -13,6 +13,7 @@
 - `/exit` does the same as `/quit`
 - Press `Esc` twice to stop the agent
 - Press `Ctrl+S` to put a half-typed message aside, and again to bring it back
+- Send `.` to let the agent continue where it stopped
 
 ## Install
 
