@@ -1,0 +1,23 @@
+{
+  "name": "@ingur/pi-tweaks",
+  "version": "0.1.0",
+  "description": "Small changes to pi",
+  "type": "module",
+  "license": "MIT",
+  "repository": "github:ingur/pi-tweaks",
+  "keywords": ["pi-package"],
+  "files": ["src"],
+  "engines": { "node": ">=22.19" },
+  "scripts": { "check": "tsc --noEmit", "test": "node --test --test-timeout=300000 tests/*.test.ts" },
+  "pi": { "extensions": ["./src/*.ts"] },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "1.10.0",
+    "@earendil-works/pi-tui": "1.10.0",
+    "@types/node": "^22",
+    "typescript": "^5.9"
+  }
+}
